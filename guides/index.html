@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习教程 - Kontext LoRA完整指南</title>
+    <meta name="description" content="全面的Kontext LoRA学习教程，从基础入门到高级应用，包括模型训练、ComfyUI集成、最佳实践等专业指导内容。">
+    <meta name="keywords" content="Kontext LoRA教程,AI训练指南,ComfyUI集成,机器学习教程,LoRA训练,最佳实践">
+    <link rel="canonical" href="https://kontextlora.mom/guides/">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script defer data-domain="kontextlora.mom" src="https://click.pageview.click/js/script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo"><a href="../" style="text-decoration: none; color: inherit;">Kontext LoRA</a></div>
+                <ul class="nav-menu">
+                    <li><a href="../">首页</a></li>
+                    <li><a href="../tools/">工具</a></li>
+                    <li><a href="#guides" class="active">教程</a></li>
+                    <li><a href="../blog/">博客</a></li>
+                    <li><a href="../pages/about.html">关于</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="breadcrumb">
+            <div class="container">
+                <a href="../">首页</a> <span>/</span> <span>学习教程</span>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Kontext LoRA 完整学习指南</h1>
+                <p style="text-align: center; font-size: 1.2rem; color: var(--secondary); max-width: 800px; margin: 0 auto 3rem;">
+                    从零基础到专家级应用，系统化学习Kontext LoRA技术的每一个环节
+                </p>
+
+                <!-- Getting Started Section -->
+                <div class="section" style="background: rgba(6, 182, 212, 0.05); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">🚀 快速入门</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=200&fit=crop" alt="Getting Started Guide" loading="lazy">
+                            <h3>新手入门指南</h3>
+                            <p>完整的Kontext LoRA入门教程，包括基础概念、环境设置、第一次图像生成体验。适合完全没有AI经验的用户。</p>
+                            <div class="tag">初学者</div>
+                            <div class="tag">基础概念</div>
+                            <div class="tag">环境配置</div>
+                            <a href="getting-started.html" class="btn" style="margin-top: 1rem;">开始学习</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=200&fit=crop" alt="Basic Operations" loading="lazy">
+                            <h3>基础操作教程</h3>
+                            <p>学习Kontext LoRA的核心功能，包括文本生图、图像转换、参数调节等基本操作，快速上手AI图像创作。</p>
+                            <div class="tag">基础操作</div>
+                            <div class="tag">参数调节</div>
+                            <div class="tag">实践练习</div>
+                            <a href="basic-operations.html" class="btn" style="margin-top: 1rem;">学习操作</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=200&fit=crop" alt="First Project" loading="lazy">
+                            <h3>第一个项目实战</h3>
+                            <p>通过一个完整的角色创建项目，学习Kontext LoRA的实际应用。从概念设计到最终输出的全流程指导。</p>
+                            <div class="tag">项目实战</div>
+                            <div class="tag">角色创建</div>
+                            <div class="tag">全流程</div>
+                            <a href="first-project.html" class="btn" style="margin-top: 1rem;">开始项目</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Training Section -->
+                <div class="section" style="background: rgba(30, 41, 59, 0.3); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">🧠 模型训练专题</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=200&fit=crop" alt="Training Guide" loading="lazy">
+                            <h3>LoRA训练完整指南</h3>
+                            <p>深入了解Kontext LoRA的训练原理和实践。包括数据准备、参数设置、训练监控、质量评估等关键环节。</p>
+                            <div class="tag">训练原理</div>
+                            <div class="tag">数据准备</div>
+                            <div class="tag">质量控制</div>
+                            <a href="training-guide.html" class="btn" style="margin-top: 1rem;">学习训练</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=200&fit=crop" alt="Data Preparation" loading="lazy">
+                            <h3>数据集准备技巧</h3>
+                            <p>学习如何准备高质量的训练数据集。包括图像选择标准、数据清洗、标注方法和数据增强技术。</p>
+                            <div class="tag">数据选择</div>
+                            <div class="tag">质量控制</div>
+                            <div class="tag">数据增强</div>
+                            <a href="data-preparation.html" class="btn" style="margin-top: 1rem;">准备数据</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop" alt="Advanced Training" loading="lazy">
+                            <h3>高级训练技术</h3>
+                            <p>掌握高级训练技巧，包括超参数优化、训练策略调整、多GPU训练、训练加速等专业技术。</p>
+                            <div class="tag">超参数优化</div>
+                            <div class="tag">多GPU训练</div>
+                            <div class="tag">性能优化</div>
+                            <a href="advanced-training.html" class="btn" style="margin-top: 1rem;">高级技术</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integration Section -->
+                <div class="section" style="background: rgba(8, 145, 178, 0.1); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">🔧 工具集成指南</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=200&fit=crop" alt="ComfyUI Integration" loading="lazy">
+                            <h3>ComfyUI集成教程</h3>
+                            <p>详细的ComfyUI工作流集成指南，包括节点配置、工作流设计、批量处理设置和高级自动化技巧。</p>
+                            <div class="tag">ComfyUI</div>
+                            <div class="tag">工作流</div>
+                            <div class="tag">自动化</div>
+                            <a href="comfyui-integration.html" class="btn" style="margin-top: 1rem;">集成ComfyUI</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=200&fit=crop" alt="API Usage" loading="lazy">
+                            <h3>API接口使用指南</h3>
+                            <p>学习如何通过API接口集成Kontext LoRA功能到您的应用中。包括认证、请求格式、错误处理等技术细节。</p>
+                            <div class="tag">API集成</div>
+                            <div class="tag">应用开发</div>
+                            <div class="tag">技术文档</div>
+                            <a href="../pages/api-docs.html" class="btn" style="margin-top: 1rem;">查看API</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=200&fit=crop" alt="Workflow Optimization" loading="lazy">
+                            <h3>工作流程优化</h3>
+                            <p>优化您的AI创作工作流程，提高效率和质量。包括批量处理技巧、质量控制流程和团队协作方法。</p>
+                            <div class="tag">流程优化</div>
+                            <div class="tag">效率提升</div>
+                            <div class="tag">团队协作</div>
+                            <a href="workflow-optimization.html" class="btn" style="margin-top: 1rem;">优化流程</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advanced Applications -->
+                <div class="section" style="background: rgba(0, 212, 255, 0.05); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">🎨 高级应用案例</h2>
+                    <div class="grid">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&h=200&fit=crop" alt="Character Consistency" loading="lazy">
+                            <h3>角色一致性实现</h3>
+                            <p>深入学习如何在不同场景中保持角色的视觉一致性。包括技术原理、实践技巧和常见问题解决方案。</p>
+                            <div class="tag">角色一致性</div>
+                            <div class="tag">多场景应用</div>
+                            <div class="tag">问题解决</div>
+                            <a href="character-consistency.html" class="btn" style="margin-top: 1rem;">学习技巧</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=200&fit=crop" alt="Style Transfer" loading="lazy">
+                            <h3>风格迁移技术</h3>
+                            <p>掌握高级风格迁移技术，学习如何在保持内容完整性的同时实现完美的风格转换和融合。</p>
+                            <div class="tag">风格迁移</div>
+                            <div class="tag">内容保持</div>
+                            <div class="tag">高级技术</div>
+                            <a href="style-transfer-advanced.html" class="btn" style="margin-top: 1rem;">高级风格</a>
+                        </div>
+
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400&h=200&fit=crop" alt="Commercial Applications" loading="lazy">
+                            <h3>商业应用指南</h3>
+                            <p>了解Kontext LoRA在商业环境中的应用，包括品牌设计、营销内容创作、产品包装等实际案例。</p>
+                            <div class="tag">商业应用</div>
+                            <div class="tag">品牌设计</div>
+                            <div class="tag">实际案例</div>
+                            <a href="commercial-applications.html" class="btn" style="margin-top: 1rem;">商业应用</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Best Practices -->
+                <div class="section" style="background: rgba(51, 65, 85, 0.3); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">⭐ 最佳实践与技巧</h2>
+                    <div class="content-wrapper">
+                        <div class="main-content">
+                            <h3>专业使用技巧集合</h3>
+                            <p>收集整理的专业使用技巧和最佳实践，帮助您避免常见错误，提高创作效率和质量。</p>
+
+                            <div class="highlight">
+                                <h4>核心使用原则</h4>
+                                <ul>
+                                    <li><strong>质量优于数量：</strong>专注于创建少量高质量内容而非大量平庸作品</li>
+                                    <li><strong>迭代改进：</strong>通过多次迭代和反馈逐步完善作品</li>
+                                    <li><strong>参数实验：</strong>系统性地测试不同参数组合找到最佳设置</li>
+                                    <li><strong>风格一致性：</strong>在项目中保持统一的视觉风格和质量标准</li>
+                                </ul>
+                            </div>
+
+                            <h4>常见问题预防</h4>
+                            <ul>
+                                <li>避免过度训练导致的模型退化</li>
+                                <li>合理控制生成参数避免异常输出</li>
+                                <li>注意版权和伦理问题</li>
+                                <li>定期备份重要的模型和配置文件</li>
+                            </ul>
+
+                            <h4>效率提升建议</h4>
+                            <ul>
+                                <li>建立标准化的项目管理流程</li>
+                                <li>使用批量处理工具处理重复任务</li>
+                                <li>创建可重用的预设和模板</li>
+                                <li>与团队建立有效的协作机制</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="sidebar">
+                            <h4>学习路径推荐</h4>
+                            <ol>
+                                <li><a href="getting-started.html">1. 新手入门</a></li>
+                                <li><a href="basic-operations.html">2. 基础操作</a></li>
+                                <li><a href="first-project.html">3. 项目实战</a></li>
+                                <li><a href="training-guide.html">4. 模型训练</a></li>
+                                <li><a href="comfyui-integration.html">5. 工具集成</a></li>
+                                <li><a href="best-practices.html">6. 最佳实践</a></li>
+                            </ol>
+                            
+                            <h4>进阶学习</h4>
+                            <ul>
+                                <li><a href="advanced-training.html">高级训练技术</a></li>
+                                <li><a href="character-consistency.html">角色一致性</a></li>
+                                <li><a href="commercial-applications.html">商业应用</a></li>
+                            </ul>
+                            
+                            <h4>技术支持</h4>
+                            <ul>
+                                <li><a href="../pages/faq.html">常见问题</a></li>
+                                <li><a href="../pages/support.html">技术支持</a></li>
+                                <li><a href="../pages/community.html">社区讨论</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>入门教程</h4>
+                    <ul>
+                        <li><a href="getting-started.html">新手入门</a></li>
+                        <li><a href="basic-operations.html">基础操作</a></li>
+                        <li><a href="first-project.html">第一个项目</a></li>
+                        <li><a href="best-practices.html">最佳实践</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>高级应用</h4>
+                    <ul>
+                        <li><a href="training-guide.html">模型训练</a></li>
+                        <li><a href="comfyui-integration.html">ComfyUI集成</a></li>
+                        <li><a href="character-consistency.html">角色一致性</a></li>
+                        <li><a href="advanced-training.html">高级训练</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>技术支持</h4>
+                    <ul>
+                        <li><a href="../pages/faq.html">常见问题</a></li>
+                        <li><a href="../pages/support.html">技术支持</a></li>
+                        <li><a href="../pages/community.html">社区论坛</a></li>
+                        <li><a href="../pages/contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>相关资源</h4>
+                    <ul>
+                        <li><a href="../tools/">工具套件</a></li>
+                        <li><a href="../blog/">技术博客</a></li>
+                        <li><a href="../pages/api-docs.html">API文档</a></li>
+                        <li><a href="../pages/about.html">关于我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kontext LoRA. 专业AI学习平台，助力创作者成长。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(30, 41, 59, 0.98)';
+            } else {
+                header.style.background = 'rgba(30, 41, 59, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
